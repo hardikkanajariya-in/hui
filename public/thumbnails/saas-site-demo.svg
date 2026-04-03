@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f0f4ff"/>
+  <!-- Top nav bar -->
+  <rect x="0" y="0" width="800" height="56" fill="white"/>
+  <rect x="30" y="18" width="80" height="20" rx="4" fill="#4f46e5"/>
+  <rect x="580" y="22" width="50" height="12" rx="3" fill="#d1d5db"/>
+  <rect x="650" y="22" width="50" height="12" rx="3" fill="#d1d5db"/>
+  <rect x="720" y="22" width="50" height="12" rx="3" fill="#d1d5db"/>
+  <!-- Hero text -->
+  <text x="400" y="200" text-anchor="middle" fill="#1a1a2e" font-family="system-ui,sans-serif" font-size="42" font-weight="800">SaaS Website</text>
+  <text x="400" y="250" text-anchor="middle" fill="#6b7280" font-family="system-ui,sans-serif" font-size="18">Home · Pricing · About</text>
+  <!-- Pricing cards hint -->
+  <rect x="140" y="310" width="160" height="120" rx="10" fill="white" stroke="#e5e7eb"/>
+  <rect x="320" y="300" width="160" height="130" rx="10" fill="white" stroke="#4f46e5" stroke-width="2"/>
+  <rect x="500" y="310" width="160" height="120" rx="10" fill="white" stroke="#e5e7eb"/>
+</svg>
