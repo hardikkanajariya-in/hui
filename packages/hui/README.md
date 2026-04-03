@@ -1,6 +1,17 @@
 # HUI
 
-> Creative, modern, fully customizable React UI library
+Creative, modern, fully customizable React UI library.
+
+[![Repository](https://img.shields.io/badge/GitHub-hardikkanajariya--in%2Fhui-181717?logo=github)](https://github.com/hardikkanajariya-in/hui)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../../LICENSE)
+
+## Status
+
+The `hui` package is currently in **early public scaffold** status.
+
+- Package structure is ready
+- Build pipeline is configured
+- Initial exports are intentionally minimal while the component API stabilizes
 
 ## Installation
 
@@ -8,24 +19,26 @@
 npm install hui
 ```
 
-## Usage
+## Current Usage
 
 ```tsx
-import { Button } from "hui";
+import { HUI_VERSION } from "hui";
 
-export default function App() {
-  return <Button>Click me</Button>;
-}
+console.log(HUI_VERSION);
 ```
 
-## Features
+## What is coming next
 
-- Fully customizable with CSS variables
-- Built with React and Tailwind CSS
-- Mobile-first responsive design
-- Dark mode support
-- Framer Motion animations
-- TypeScript-first
+- Production-ready component exports
+- Shared design tokens and styles
+- Better docs and examples for each component
+- Stable public API for npm consumers
+
+## Repository
+
+- Repo: https://github.com/hardikkanajariya-in/hui
+- Creator: Hardik Kanajariya
+- Website: http://hardikkanajariya.in
 
 ## License
 

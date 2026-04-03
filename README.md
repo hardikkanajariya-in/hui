@@ -7,6 +7,10 @@
 Built with Next.js 16, React 19, Tailwind CSS 4, Framer Motion 12, and TypeScript 5.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/hardikkanajariya-in/hui/actions/workflows/ci.yml/badge.svg)](https://github.com/hardikkanajariya-in/hui/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/hardikkanajariya-in/hui/actions/workflows/codeql.yml/badge.svg)](https://github.com/hardikkanajariya-in/hui/actions/workflows/codeql.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/hardikkanajariya-in/hui?style=flat&logo=github)](https://github.com/hardikkanajariya-in/hui/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/hardikkanajariya-in/hui)](https://github.com/hardikkanajariya-in/hui/issues)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61dafb?logo=react)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://typescriptlang.org)
@@ -31,6 +35,14 @@ Built with Next.js 16, React 19, Tailwind CSS 4, Framer Motion 12, and TypeScrip
 - **Dark/Light Mode** — System-aware theme with smooth transitions
 - **Scroll Animations** — Reveal effects with `prefers-reduced-motion` support
 - **Accessible** — Skip links, focus traps, ARIA attributes, keyboard navigation
+
+## Project Status
+
+HUI is currently in active development.
+
+- The **platform/docs site** is already functional and open source
+- The **`packages/hui` npm package** is scaffolded and ready for component exports
+- More production-ready public component exports will be added incrementally
 
 ## Tech Stack
 

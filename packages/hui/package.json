@@ -29,11 +29,15 @@
   },
   "keywords": ["react", "ui", "components", "tailwind", "hui"],
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "bugs": {
     "url": "https://github.com/hardikkanajariya-in/hui/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/hardikkanajariya-in/hui.git"
+    "url": "https://github.com/hardikkanajariya-in/hui.git",
+    "directory": "packages/hui"
   }
 }
