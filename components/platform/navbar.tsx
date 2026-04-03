@@ -58,7 +58,7 @@ export function Navbar() {
 
             {/* GitHub link */}
             <a
-              href="https://github.com"
+              href="https://github.com/hardikkanajariya-in/hui"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center min-w-[44px] min-h-[44px] rounded-lg text-[var(--hui-muted-fg)] hover:text-[var(--hui-fg)] transition-colors"

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
@@ -25,17 +25,27 @@ export function FloatingShapes({
   className,
 }: FloatingShapesProps) {
   const prefersReduced = useReducedMotion();
-  const shapes = useMemo(() => {
-    return Array.from({ length: count }).map((_, i) => ({
-      id: i,
-      size: 100 + Math.random() * 200,
-      x: Math.random() * 100,
-      y: Math.random() * 100,
-      color: colors[i % colors.length],
-      delay: Math.random() * speed,
-      duration: speed + Math.random() * speed,
-    }));
+  const [shapes, setShapes] = useState<
+    { id: number; size: number; x: number; y: number; color: string; delay: number; duration: number }[]
+  >([]);
+
+  useEffect(() => {
+    setShapes(
+      Array.from({ length: count }).map((_, i) => ({
+        id: i,
+        size: 100 + Math.random() * 200,
+        x: Math.random() * 100,
+        y: Math.random() * 100,
+        color: colors[i % colors.length],
+        delay: Math.random() * speed,
+        duration: speed + Math.random() * speed,
+      }))
+    );
   }, [count, colors, speed]);
+
+  if (shapes.length === 0) {
+    return null;
+  }
 
   return (
     <div
@@ -56,10 +66,14 @@ export function FloatingShapes({
             top: `${shape.y}%`,
             filter: `blur(${blur}px)`,
           }}
-          animate={prefersReduced ? {} : {
-            x: [0, 30, -20, 10, 0],
-            y: [0, -25, 15, -10, 0],
-          }}
+          animate={
+            prefersReduced
+              ? {}
+              : {
+                  x: [0, 30, -20, 10, 0],
+                  y: [0, -25, 15, -10, 0],
+                }
+          }
           transition={{
             duration: shape.duration,
             delay: shape.delay,

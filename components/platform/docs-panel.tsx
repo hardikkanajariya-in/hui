@@ -14,7 +14,17 @@ interface DocsPanelProps {
   className?: string;
 }
 
+function toPascalCase(value: string) {
+  return value
+    .split(/[^a-zA-Z0-9]+/)
+    .filter(Boolean)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join("");
+}
+
 export function DocsPanel({ componentName, slug, propSchema, className }: DocsPanelProps) {
+  const exportName = toPascalCase(slug || componentName);
+
   return (
     <div className={cn("rounded-xl border border-[var(--hui-border)] overflow-hidden", className)}>
       <Tabs defaultValue="usage" variant="underline">
@@ -27,7 +37,7 @@ export function DocsPanel({ componentName, slug, propSchema, className }: DocsPa
         <TabPanel value="usage" className="p-5 space-y-4">
           <p className="text-sm text-[var(--hui-muted-fg)]">Import and use the component:</p>
           <CodePanel
-            code={`import { ${componentName} } from "hui";\n\nexport default function Example() {\n  return <${componentName}>Hello</${componentName}>;\n}`}
+            code={`import { ${exportName} } from "hui";\n\nexport default function Example() {\n  return <${exportName} />;\n}`}
             language="tsx"
             filename="example.tsx"
           />

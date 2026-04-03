@@ -9,7 +9,7 @@ const libraryLinks = [
 
 const resourceLinks = [
   { href: "/docs", label: "Documentation" },
-  { href: "https://github.com", label: "GitHub" },
+  { href: "https://github.com/hardikkanajariya-in/hui", label: "GitHub" },
   { href: "/changelog", label: "Changelog" },
 ];
 
