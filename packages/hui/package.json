@@ -1,0 +1,39 @@
+{
+  "name": "hui",
+  "version": "0.0.1",
+  "description": "HUI — Creative, modern, fully customizable React UI library",
+  "author": "Hardik Kanajariya <contact@hardikkanajariya.in> (http://hardikkanajariya.in)",
+  "homepage": "https://github.com/hardikkanajariya-in/hui",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./styles": "./dist/styles.css"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["react", "ui", "components", "tailwind", "hui"],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/hardikkanajariya-in/hui/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hardikkanajariya-in/hui.git"
+  }
+}

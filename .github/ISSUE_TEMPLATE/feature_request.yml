@@ -1,0 +1,51 @@
+name: Feature request
+description: Suggest an improvement or new feature for HUI
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your idea.
+
+        Please explain the problem and the outcome you want.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What problem are you facing?
+      placeholder: A clear and concise description of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What would you like to happen?
+      placeholder: Describe the feature or improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: Any other approaches you considered.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Components
+        - Sections
+        - Pages
+        - Templates
+        - Playground
+        - Documentation
+        - Accessibility
+        - Performance
+        - Tooling / CI
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or references
+      description: Add examples, mockups, screenshots, or links if helpful.

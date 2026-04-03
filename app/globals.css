@@ -1,9 +1,119 @@
 @import "tailwindcss";
 
+/*──────────────────────────────────────────────
+  Reset
+──────────────────────────────────────────────*/
 *,
 *::before,
 *::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+/*──────────────────────────────────────────────
+  Tailwind theme tokens
+──────────────────────────────────────────────*/
+@theme inline {
+  /* Brand colors */
+  --color-primary: #4f46e5;          /* indigo-600 */
+  --color-primary-hover: #4338ca;    /* indigo-700 */
+  --color-primary-light: #818cf8;    /* indigo-400 */
+  --color-primary-fg: #ffffff;
+
+  /* Category accent colors */
+  --color-accent-component: #6366f1; /* indigo-500 */
+  --color-accent-section: #8b5cf6;   /* violet-500 */
+  --color-accent-page: #ec4899;      /* pink-500 */
+  --color-accent-template: #f59e0b;  /* amber-500 */
+  --color-accent-hook: #10b981;      /* emerald-500 */
+
+  /* Gradients */
+  --color-gradient-start: #4f46e5;
+  --color-gradient-mid: #7c3aed;
+  --color-gradient-end: #ec4899;
+
+  /* Radius scale */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Font families */
+  --font-sans: var(--font-geist-sans, ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--font-geist-mono, ui-monospace, SFMono-Regular, monospace);
+}
+
+/*──────────────────────────────────────────────
+  Light mode custom properties (default)
+──────────────────────────────────────────────*/
+:root {
+  --hui-bg: #ffffff;
+  --hui-fg: #0f172a;
+  --hui-primary: #4f46e5;
+  --hui-primary-fg: #ffffff;
+  --hui-muted: #f1f5f9;
+  --hui-muted-fg: #64748b;
+  --hui-border: #e2e8f0;
+  --hui-ring: #4f46e5;
+  --hui-card: #ffffff;
+  --hui-card-fg: #0f172a;
+
+  color-scheme: light;
+}
+
+/*──────────────────────────────────────────────
+  Dark mode (system preference)
+──────────────────────────────────────────────*/
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --hui-bg: #0b1120;
+    --hui-fg: #e2e8f0;
+    --hui-primary: #818cf8;
+    --hui-primary-fg: #0f172a;
+    --hui-muted: #1e293b;
+    --hui-muted-fg: #94a3b8;
+    --hui-border: #1e293b;
+    --hui-ring: #818cf8;
+    --hui-card: #131c31;
+    --hui-card-fg: #e2e8f0;
+
+    color-scheme: dark;
+  }
+}
+
+/*──────────────────────────────────────────────
+  Dark mode (manual toggle via .dark class)
+──────────────────────────────────────────────*/
+.dark {
+  --hui-bg: #0b1120;
+  --hui-fg: #e2e8f0;
+  --hui-primary: #818cf8;
+  --hui-primary-fg: #0f172a;
+  --hui-muted: #1e293b;
+  --hui-muted-fg: #94a3b8;
+  --hui-border: #1e293b;
+  --hui-ring: #818cf8;
+  --hui-card: #131c31;
+  --hui-card-fg: #e2e8f0;
+
+  color-scheme: dark;
+}
+
+/*──────────────────────────────────────────────
+  Base styles
+──────────────────────────────────────────────*/
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--hui-bg);
+  color: var(--hui-fg);
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
